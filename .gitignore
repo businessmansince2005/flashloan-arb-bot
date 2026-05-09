@@ -1,0 +1,31 @@
+# Dependency Directories
+node_modules/
+venv/
+.venv/
+
+# Environment Variables (SENSITIVE)
+.env
+.env.local
+
+# Hardhat/Solidity Artifacts
+artifacts/
+cache/
+typechain/
+typechain-types/
+
+# Data & Models (Large files or sensitive signals)
+data/arbitrage_signals.csv
+data/uniswap_history.json
+data/uniswap_historical.csv
+ml_models/*.joblib
+ml_models/venv/
+
+# OS/IDE Files
+.DS_Store
+.vscode/
+.idea/
+*.log
+
+# Keep the data folder structure but ignore content
+!data/.gitkeep
+node_modules
